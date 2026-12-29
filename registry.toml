@@ -1,0 +1,131 @@
+# Canonical catalog of autocrank .spool packs.
+# Built .spool binaries live in gitignored dist/ and ~/.local/share/autocrank/spools/.
+# Verify against dist/*.spool with: ./scripts/build.py verify-registry
+
+schema_version = 1
+
+[spools.stacks]
+source_type = "converter"
+kind = "corpus"
+version = "2026-12-16-c3044306"
+items = 16513
+size_bytes = 45318144
+sha256 = "ee633685960a5bc12a678828eafad5db8e4ea7aa4f9b6430e179091306033c36"
+content_hash = "dbde25223caef8ab402b3b2c454250e07ec33f4a5a8409775ae755761cfe38de"
+cite_key = "stacks-project"
+upstream_url = "https://github.com/stacks/stacks-project"
+license = "GFDL"
+redistributable = true
+converter_dir = "converters/stacks"
+cache_dir = "cache/stacks-project"
+notes = "Stacks Project full TeX checkout converted via mode-aware lexer"
+
+[spools.nlab]
+source_type = "converter"
+kind = "corpus"
+version = "2026-12-19-5e3647b4"
+items = 13713
+size_bytes = 161406976
+sha256 = "8222aa5c97e538d74b2b6e2facd5c3dc15e460d98bfbd012b7fd19509d58555a"
+content_hash = "6d4decfcc3c3c3940668b798115eb14bd216a22b6a9bf11c4e0d7adac0c1359f"
+cite_key = "nlab"
+upstream_url = "https://github.com/ncatlab/nlab-content"
+license = "nLab open wiki (verify per-page reuse terms before public binary mirroring)"
+redistributable = false
+converter_dir = "converters/nlab"
+cache_dir = "cache/nlab-content"
+notes = "nLab Maruku + itex2MML checkout converted with redirect resolution and citation graph"
+
+[spools.dlmf]
+source_type = "converter"
+kind = "corpus"
+version = "1.2.9-2026-12-15"
+items = 12023
+size_bytes = 20430848
+sha256 = "e1df15d4115fb272d2cc1d0f81d8fb075534100131c8d06337dff5e7e3d3ec4b"
+content_hash = "2f8fa80cf16769e660420f5fbcd49eb65059f3618fd9b476723a73845c1fe162"
+cite_key = "NIST:DLMF"
+upstream_url = "https://dlmf.nist.gov"
+license = "US Public Domain (NIST DLMF; cite NIST:DLMF)"
+redistributable = true
+converter_dir = "converters/dlmf"
+cache_dir = "cache/dlmf"
+notes = "NIST DLMF chapters 1-36 HTML5 cache plus editorial patches.jsonl"
+
+[spools.kerodon]
+source_type = "converter"
+kind = "corpus"
+version = "2026-06-25"
+items = 7100
+size_bytes = 19947520
+sha256 = "bb9da41470c3388bedd234ec360ba5bb440577bff5d49674a9de19b665a02cbc"
+content_hash = "f364e044cff08eb78f5ff6eac23dc860ecad4ac07c6732b0a9eb9d25e259fad2"
+cite_key = "kerodon"
+upstream_url = "https://kerodon.net"
+license = "Verify kerodon.net redistribution terms before public binary hosting"
+redistributable = false
+converter_dir = "converters/kerodon"
+cache_dir = "cache/kerodon"
+notes = "Jacob Lurie's Kerodon tags HTML cache plus patches.jsonl"
+
+[spools.lmfdb]
+source_type = "converter"
+kind = "corpus"
+version = "2026-12-26-devmirror"
+items = 8597
+size_bytes = 18448384
+sha256 = "d99583eea0cce4ee15724eab968b6a581f4082c4533af4644b2c5e76523c5a42"
+content_hash = "504346dda4675ec213b535c5a0bc63d7cd2ca79bb5d9f5d63874b76a2d4cc3ca"
+cite_key = "lmfdb"
+upstream_url = "https://www.lmfdb.org"
+license = "CC-BY-SA-4.0"
+redistributable = true
+converter_dir = "converters/lmfdb"
+cache_dir = "cache/lmfdb/cache"
+notes = "LMFDB knowls, schema columns, and classification tables"
+
+[spools.symmetricfunctions]
+source_type = "converter"
+kind = "corpus"
+version = "2026-12-24-a5072ca3"
+items = 2126
+size_bytes = 9543680
+sha256 = "bc87b438a5e7613f7af08780f19ed29632aeee78ae4fcd1d20a57356e8db8850"
+content_hash = "b051128c09054d9198c27caa02793be4cabd5e9b506b20778a41e04238b7fea1"
+cite_key = "Alexandersson2020"
+upstream_url = "https://github.com/PerAlexandersson/symmetricfunctions.com"
+license = "CC-BY-4.0"
+redistributable = true
+converter_dir = "converters/symmetricfunctions"
+cache_dir = "cache/symmetricfunctions/repo"
+notes = "Per Alexandersson's Symmetric Functions Catalog"
+
+[spools.qseries-modern]
+source_type = "converter"
+kind = "corpus"
+version = "2026-12-26-v2.0-w1.2"
+items = 77
+size_bytes = 499712
+sha256 = "e25651028967e39c31f2cd8ee47ce4fb83f31f4d44b09f28e5fc1338c533f654"
+content_hash = "eecaccff1090eeac860f8a96b33bb02ff4d050c60aa6405dc5614728de37d50a"
+cite_key = "qseries-modern-spool"
+upstream_url = "https://arxiv.org"
+license = "Curated research synthesis pack (primary literature 1988-2026)"
+redistributable = false
+converter_dir = "converters/qseries-modern"
+notes = "Self-contained generator backed by verify_identities.py exact q-series verification suite"
+
+[spools.q-series]
+source_type = "workspace"
+kind = "corpus"
+version = "0.1.0"
+items = 569
+size_bytes = 3702784
+sha256 = "b4576814deca5783d863275b76005feab770c93ae2fd167586b8a3f835712627"
+content_hash = "45387cbb9d9cf62e64daed3d03cced2bffa441e0e8c5846eb40e2958d193cb46"
+cite_key = "q-series-corpus"
+upstream_url = "../q-series"
+license = "Authored autocrank workspace corpus (../q-series)"
+redistributable = false
+workspace_dir = "../q-series"
+notes = "Packed directly from the standalone q-series autocrank workspace repo via scripts/export_corpus_spool.py"

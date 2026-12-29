@@ -1,0 +1,248 @@
+[
+  {
+    "item_id": "hab-04",
+    "name": "Kontsevich-Zagier F(zeta_m) exact values",
+    "status": "PASS",
+    "detail": "F(1)=1, F(-1)=3, F(zeta_3)=5-zeta_3, F(i)=8-3i, F(zeta_6)=17-13*zeta_6"
+  },
+  {
+    "item_id": "hab-05",
+    "name": "Zagier strange identity asymptotic expansion",
+    "status": "PASS",
+    "detail": "F(e^-t) == L-series asymp to O(t^12); n![t^n]=[1, 1, 3, 19, 207, 3451]; Fishburn [x^n]F(1-x)=[1,1,2,5,15,53,217]"
+  },
+  {
+    "item_id": "hab-06,11",
+    "name": "Trefoil Habiro-Masbaum, Rosso-Jones, and F(zeta_N)",
+    "status": "PASS",
+    "detail": "Habiro-Masbaum J_N(3_1;q)==Rosso-Jones N=1..5; dual q-Poch N=1..4; J_N(3_1^l;zeta_N)==zeta_N*F(zeta_N) N=1..12"
+  },
+  {
+    "item_id": "hab-07",
+    "name": "Figure-eight colored Jones & Kashaev invariant",
+    "status": "PASS",
+    "detail": "4_1 amphichiral N=1..5, Kashaev==J_N(zeta_N), N=150 vol_corr=2.0185 (true 2.0299)"
+  },
+  {
+    "item_id": "hab-09",
+    "name": "Masbaum twist knot cyclotomic coefficients C_{p,n}",
+    "status": "PASS",
+    "detail": "Masbaum (2003) C_{p,n}(q) verified n=0..4 for K_0, K_{-1}=4_1, K_1=3_1, and J_2(K_2=5_2)"
+  },
+  {
+    "item_id": "hab-10",
+    "name": "q-Holonomic recurrence for colored Jones of 3_1",
+    "status": "PASS",
+    "detail": "Trefoil q-holonomic u_N + q^{3N-3/2} u_{N-1} == q^{3(N-1)/2}(q^{N-1/2}-q^{-(N-1/2)}) verified N=2..6"
+  },
+  {
+    "item_id": "mm-01..05",
+    "name": "Zwegers theta, mu, Mordell h, completion mu_hat",
+    "status": "PASS",
+    "detail": "theta JTP, mu sym/shift, g_{1/2,1/2}=i*eta^3, Thm 1.16 <1e-35; mu_hat S err=1.1e-41, T err=3.7e-41; Mordell h err=1.4e-40"
+  },
+  {
+    "item_id": "mm-08",
+    "name": "3rd-order mock theta Appell-Lerch & Ramanujan relations",
+    "status": "PASS",
+    "detail": "f(q) & omega(q) Lambert, Ramanujan relations to O(q^55); exact mu+eta-quotient errs=3.5e-41, 2.5e-42"
+  },
+  {
+    "item_id": "mm-09",
+    "name": "Zwegers signature-(1,1) indefinite theta S-modularity",
+    "status": "PASS",
+    "detail": "Zwegers signature-(1,1) indefinite theta S-law err=9.13e-42"
+  },
+  {
+    "item_id": "mm-10",
+    "name": "5th-order mock theta indefinite theta identity",
+    "status": "PASS",
+    "detail": "f_0(q) Hecke sum & chi_0(q)==2F_0(q)-phi_0(-q) verified to O(q^50)"
+  },
+  {
+    "item_id": "mm-11..12",
+    "name": "Dyson rank R(-1;q)=f(q), R(zeta_6;q)=chi(q)",
+    "status": "PASS",
+    "detail": "Dyson rank R(-1;q)==f(q), R(zeta_6;q)==chi(q) n=1..18; level-3->level-1 two-mu <1e-35; BO(2006) K=120 matches alpha(n)"
+  },
+  {
+    "item_id": "mm-13",
+    "name": "Hurwitz class number mock modular form H_hat",
+    "status": "PASS",
+    "detail": "H(0..12) exact; Gamma_0(4) modularity err=4.42e-32"
+  },
+  {
+    "item_id": "qm-03",
+    "name": "Lawrence-Zagier Poincare homology sphere chi_60",
+    "status": "PASS",
+    "detail": "LZ odd chi_+- S-law err=1.90e-41; L(0,chi_+)=2; exact WRT tau_N for N=2..6"
+  },
+  {
+    "item_id": "qm-04",
+    "name": "Dedekind eta chi_12 expansion",
+    "status": "PASS",
+    "detail": "sum chi_12(n) q^((n^2-1)/24) == (q;q)_inf verified to O(q^60)"
+  },
+  {
+    "item_id": "qm-07",
+    "name": "Rogers (1917) false theta identity",
+    "status": "PASS",
+    "detail": "sum q^n(q;q^2)_n/(-q;q)_{2n+1} == sum (-1)^n q^(3n(n+1)/2) verified to O(q^55)"
+  },
+  {
+    "item_id": "qm-09",
+    "name": "Folsom-Ono-Rhoades radial cancellation",
+    "status": "PASS",
+    "detail": "FOR(2013) Thm 1.1 -4*sum(-zeta;zeta)_n^2 zeta^(n+1) verified exact & radial for k=1,2,3,4"
+  },
+  {
+    "item_id": "qm-10",
+    "name": "Andrews-Dyson-Hickerson sigma(q) identities",
+    "status": "PASS",
+    "detail": "ADH sigma(q) 3 forms exact to O(q^55); weight-1 cocycle max step=0.0021 vs weight-0 15.07"
+  },
+  {
+    "item_id": "nahm-01..05,11",
+    "name": "Rogers dilogarithm, pentagon, Nahm asymptotics",
+    "status": "PASS",
+    "detail": "Reflection, 5-term, special values <1e-35; RR eps=0.01 c_eff_est=0.39902 (2/5); [[2,1],[1,1]]=3/4; A_2d=4/5"
+  },
+  {
+    "item_id": "nahm-06",
+    "name": "Zagier 7 rank-1 modular Nahm triples",
+    "status": "PASS",
+    "detail": "All 7 rank-1 Nahm triples verified exact (1..2 full sums to q^15 + Slater (96),(95)/(97); 3..7 to q^55)"
+  },
+  {
+    "item_id": "nahm-07",
+    "name": "Rank-2 modular Nahm sums (A=[[2,2],[2,4]] mod 7)",
+    "status": "PASS",
+    "detail": "Rank-2 A=[[2,2],[2,4]] all 3 mod-7 triples verified to O(q^45), c_eff=4/7"
+  },
+  {
+    "item_id": "nahm-08",
+    "name": "Vlasenko-Zwegers modular triples & non-torsion regulator",
+    "status": "PASS",
+    "detail": "VZ consistent-root: 2 RR(q^1/2) triples to O(q^22), D(e^ipi/3)+D(e^ipi/3)=2.029883=Vol(4_1); A=(4/3,2/3) GB all-torsion"
+  },
+  {
+    "item_id": "nahm-09",
+    "name": "Garoufalidis-Zagier root-of-unity asymptotics & Hessian",
+    "status": "PASS",
+    "detail": "GZ(2021) m*h*log|f|/alpha=[0.9988, 0.9902, 0.9853, 0.9951, 1.0] (m=1..5); D=diag(1-x) pref=0.85058 vs 0.85065"
+  },
+  {
+    "item_id": "mp-01..02",
+    "name": "Andrews spt(n) GF, rank moment, congruences 5,7,13",
+    "status": "PASS",
+    "detail": "spt GF & spt=np-N2/2 n=1..20; mod 5,7,13 <72; spt(4)=10, spt(5)=14, spt(6)=26"
+  },
+  {
+    "item_id": "mp-03",
+    "name": "Bringmann spt-E_2-N_2 identity",
+    "status": "PASS",
+    "detail": "Bringmann spt-E_2/12 identity n=1..18; completed M(tau) S-modularity err=6.89e-42"
+  },
+  {
+    "item_id": "mp-05",
+    "name": "Mahlburg crank q^(-1/24) C(zeta;q) weight +1/2",
+    "status": "PASS",
+    "detail": "q^(-1/24) C(zeta_5; q) weight +1/2 check under (1 0; 10 1) err=8.80e-18"
+  },
+  {
+    "item_id": "mp-06",
+    "name": "Bringmann-Lovejoy overpartition rank GF",
+    "status": "PASS",
+    "detail": "R_bar(1;q)==(-q;q)/(q;q) to O(q^45); R_bar(-1;q) vs direct overpartitions n=1..12"
+  },
+  {
+    "item_id": "mp-09",
+    "name": "Capparelli partition identity",
+    "status": "PASS",
+    "detail": "Capparelli comb == (-q^2,-q^3,-q^4,-q^6;q^6)_inf == 1/(q^2,q^3,q^9,q^10;q^12)_inf n=0..35"
+  },
+  {
+    "item_id": "mp-10",
+    "name": "Kanade-Russell mod 9 identities I_1, I_2, I_3",
+    "status": "PASS",
+    "detail": "Kanade-Russell I_1, I_2, I_3 sums==mod 9 products to O(q^40); I_1 comb n=0..27"
+  },
+  {
+    "item_id": "mp-11",
+    "name": "Andrews-Warnaar partial theta product theorem",
+    "status": "PASS",
+    "detail": "Andrews-Warnaar (2007) Thm 1.1 verified for 3 (a,b) specializations to O(q^30)"
+  },
+  {
+    "item_id": "mp-12..13",
+    "name": "DeSalvo-Pak, Bessenrodt-Ono, Jensen N(2), N(3)",
+    "status": "PASS",
+    "detail": "DeSalvo-Pak n=26..148 (fails 25), BO a+b>9 (eq 2+7=9), Jensen N(2)=25, N(3)=94, GORZ He_2 limit at n=1000"
+  },
+  {
+    "item_id": "qb-01",
+    "name": "Kaneko-Zagier quasimodular ring & sl_2 triple",
+    "status": "PASS",
+    "detail": "Ramanujan ODEs verified to O(q^22) and sl_2 triple [D, -12 d/dE2] = W verified symbolically"
+  },
+  {
+    "item_id": "qb-02..04",
+    "name": "Bloch-Okounkov q-brackets & van Ittersum modularity",
+    "status": "PASS",
+    "detail": "<Q_2>, <Q_3>=0, <Q_4>, <Q_2^2>, <Q_2 f>=(D-E2/24)<f>, and <2Q_4+Q_2^2>=E4/240 verified to O(q^22)"
+  },
+  {
+    "item_id": "qb-05",
+    "name": "Andrews-Rose U_a(q) & Craig-van Ittersum-Ono primes",
+    "status": "PASS",
+    "detail": "Andrews-Rose U_1, U_2 exact to O(q^36); Craig-van Ittersum-Ono prime detector exact on n=2..35"
+  },
+  {
+    "item_id": "qb-06",
+    "name": "Eskin-Okounkov torus Hurwitz q-bracket",
+    "status": "PASS",
+    "detail": "Eskin-Okounkov <f_(2)^2>_q = E2^3/5184 - E2*E4/8640 - E6/12960 verified to O(q^22)"
+  },
+  {
+    "item_id": "qb-07",
+    "name": "Nekrasov-Okounkov hook-length formula",
+    "status": "PASS",
+    "detail": "Nekrasov-Okounkov hook-length polynomial identity in z verified exact to O(q^15)"
+  },
+  {
+    "item_id": "qb-08",
+    "name": "Bringmann-Ono-Wagner t-hook Eichler q-brackets",
+    "status": "PASS",
+    "detail": "Bringmann-Ono-Wagner <f_{a,t}>_q == sum sigma_{1-a}(n) q^(tn) verified for a=-2,0,2,3,4 to O(q^22)"
+  },
+  {
+    "item_id": "qb-09..10",
+    "name": "Bachmann-Kuhn brackets quasi-shuffle & D-closure",
+    "status": "PASS",
+    "detail": "Bachmann-Kuhn [2]^2 = 2[2,2]+[4]-[2]/6 and D([2]) = [2]/2+3[4]-4[2,2] verified to O(q^30)"
+  },
+  {
+    "item_id": "qb-11",
+    "name": "Bradley-Zhao q-duality & OOZ cyclic q-MZSV sum",
+    "status": "PASS",
+    "detail": "Bradley-Zhao zeta_q(3)=zeta_q(2,1), BZ star +(1-q)zeta_q*(2), & OOZ cyclic -(1-q)z_q^(OOZ,*)(2) verified to O(q^28)"
+  },
+  {
+    "item_id": "qb-12",
+    "name": "Okounkov Z_q algebra & stuffle product",
+    "status": "PASS",
+    "detail": "Okounkov Z_q(2)=[2], Z_q(4)=[4]-[2]/6, and stuffle Z_q(2)^2=2 Z_q(2,2)+Z_q(4) verified to O(q^28)"
+  },
+  {
+    "item_id": "qb-13",
+    "name": "Bachmann bi-bracket partition involution",
+    "status": "PASS",
+    "detail": "Bachmann bi-bracket partition relations verified for l=1,2 to O(q^25)"
+  },
+  {
+    "item_id": "enum-01..04",
+    "name": "MacMahon 3D crystal, topological vertex, & BBS motivic DT",
+    "status": "PASS",
+    "detail": "MacMahon M(q) n=0..9 exact; C_((2,1),(1),(2)) cyclic err=3.64e-38; BBS motivic DT -> M(-q) n=0..5"
+  }
+]

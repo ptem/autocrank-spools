@@ -1,0 +1,17 @@
+# Built artifacts and downloaded upstream caches (never commit binary spools or scrapes)
+/cache/
+/dist/
+/work/
+*.spool
+*.jsonl
+!converters/**/patches.jsonl
+
+# Python / Node / Nix / OS junk
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.direnv/
+.envrc.local
+result
+result-*
+.DS_Store
