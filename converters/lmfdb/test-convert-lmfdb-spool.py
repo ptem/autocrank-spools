@@ -144,6 +144,14 @@ class ConvertLmfdbRegressionTests(unittest.TestCase):
         self.assertNotIn(r"2 \\", disp)
         # 8. Numeric Sha entity inside math
         self.assertEqual(mod.clean_math_span(r"\# &#1064;(E/\Q)", False), r"\# \text{Ш}(E/\Q)")
+        # 9. Trailing TeX control space `\ ` before newline must not leave a dangling `\`
+        self.assertEqual(
+            mod.clean_math_span("(g_1,g_2,g_3) = (0),\\qquad\\ \\ \n", True),
+            r"(g_1,g_2,g_3) = (0),\qquad\ ~",
+        )
+        # Double-backslash newline `\\ ` is preserved (not treated as control space)
+        disp_nl = mod.clean_math_span("a = 1 \\\\ \nb = 2 \\\\ ", True)
+        self.assertEqual(disp_nl, "\\begin{gathered}\na = 1 \\\\ \nb = 2\n\\end{gathered}")
 
     def test_cite_href_no_double_brackets_and_url_for_all_endpoints(self) -> None:
         raw = 'See \\cite{href{https://oeis.org/A006720}{Somos-4}} and <a href="{{ url_for(\'modcurve.index_Q\') }}">curves</a>.'

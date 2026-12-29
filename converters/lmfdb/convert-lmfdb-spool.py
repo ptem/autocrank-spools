@@ -1264,6 +1264,9 @@ def clean_math_span(inner: str, is_display: bool) -> str:
     )
     # Brace unbraced non-ASCII scripts (`_é` -> `_{\text{é}}`)
     s = re.sub(r"([_^])([^\x00-\x7f])", lambda m: f"{m.group(1)}{{\\text{{{m.group(2)}}}}}", s)
+    # Rewrite trailing TeX control space (`\ ` right before end of math span) to `~`
+    # so subsequent `.strip()` never leaves a dangling trailing backslash that breaks KaTeX.
+    s = re.sub(r"(?<!\\)((?:\\\\)*)\\[ \t]+(?=\s*$)", r"\1~", s)
     if is_display:
         # Collapse blank lines inside display math so CommonMark never splits $$ blocks
         s = re.sub(r"\n[ \t]*\n+", "\n", s).strip()
