@@ -19,7 +19,7 @@ Granularity (hybrid):
   (expanding colspan, flattening nested header tables, avoiding promoted data headers).
 
 Usage:
-    python3 convert-dlmf-spool.py /tmp/spool-build-dlmf/cache -o base.jsonl
+    python3 convert-dlmf-spool.py cache/dlmf -o base.jsonl
     cat base.jsonl patches.jsonl | autocrank spool import - -o dlmf.spool --allow-overrides --strict-edges
     autocrank spool lint dlmf.spool --strict
 """
@@ -2180,7 +2180,7 @@ def format_sibling_refs(eqs: list[tuple[str, str]], valid_ids: set[str]) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Convert cached NIST DLMF HTML5 pages to autocrank spool JSONL.")
-    ap.add_argument("cache_dir", type=Path, help="Path to /tmp/spool-build-dlmf/cache")
+    ap.add_argument("cache_dir", type=Path, help="Path to cached DLMF HTML directory (e.g. cache/dlmf)")
     ap.add_argument("--chapters", nargs="*", type=int, help="Optional subset of chapter numbers (1..36)")
     ap.add_argument("-o", "--out", type=Path, help="Output JSONL file (defaults to stdout)")
     args = ap.parse_args()

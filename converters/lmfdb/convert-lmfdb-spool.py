@@ -7,7 +7,7 @@ PostgreSQL mirror (devmirror.lmfdb.xyz:5432, CC-BY-SA 4.0) so reruns are 100%
 offline and deterministic.
 
 Usage:
-    python3 convert-lmfdb-spool.py /tmp/spool-build-lmfdb/cache \\
+    python3 convert-lmfdb-spool.py cache/lmfdb/cache \\
         | autocrank spool import - -o lmfdb.spool
     autocrank spool lint lmfdb.spool --strict
 """

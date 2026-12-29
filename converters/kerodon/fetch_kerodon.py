@@ -83,7 +83,8 @@ def extract_tree_tags(html_text: str) -> list[str]:
 
 
 def main() -> None:
-    cache = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/tmp/spool-build-kerodon/cache")
+    default_cache = Path(__file__).resolve().parent.parent.parent / "cache" / "kerodon"
+    cache = Path(sys.argv[1]) if len(sys.argv) > 1 else default_cache
     pages_dir = cache / "pages"
     pages_dir.mkdir(parents=True, exist_ok=True)
     limiter = RateLimiter(0.32)

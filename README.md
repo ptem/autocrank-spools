@@ -7,7 +7,7 @@ Binary `.spool` files and downloaded upstream sources stay out of Git (`dist/` a
 ## Repository layout
 
 - `registry.toml`: canonical metadata for all packs (upstream pin, license, `redistributable` flag, SHA-256, `content_hash`, item count).
-- `converters/<name>/`: fetcher, converter script, optional `patches.jsonl`, and standalone regression tests for each external corpus (`stacks`, `nlab`, `dlmf`, `kerodon`, `lmfdb`, `symmetricfunctions`, `qseries-modern`).
+- `converters/<name>/`: fetcher, converter script, optional `patches.jsonl`, and standalone regression tests for each external corpus (`stacks`, `nlab`, `dlmf`, `kerodon`, `lmfdb`, `symmetricfunctions`, `qseries-modern`, `theorem-search`).
 - `../q-series`: remains its own `autocrank` workspace repository (packed via `export_corpus_spool.py`) and is indexed in `registry.toml`.
 - `lib/audit_spool.py` and `lib/katex_check.mjs`: shared full-corpus audit gate (`autocrank spool lint --strict`, SQLite/graph/encoding invariants, and 100% real KaTeX parsing via `lib/vendor/katex.min.js`).
 - `scripts/build.py` and `scripts/check.sh`: unified build, test, audit, registry verification, and local store installation commands.
@@ -58,6 +58,7 @@ Pick the closest existing converter as a starting template:
 | Structured DB / Postgres / knowls / tables | `converters/lmfdb/` |
 | Static HTML/Jekyll catalog with BibTeX | `converters/symmetricfunctions/` |
 | Curated literature pack + numeric verification | `converters/qseries-modern/` |
+| Hugging Face Parquet dataset + DuckDB join | `converters/theorem-search/` |
 
 ### 2. Fetch and cache upstream material politely into `cache/<name>/`
 

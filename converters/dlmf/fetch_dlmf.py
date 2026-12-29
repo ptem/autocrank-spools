@@ -91,8 +91,9 @@ def extract_sections(chapter_html: str, ch_num: int) -> list[str]:
 
 
 def main() -> None:
+    default_cache = Path(__file__).resolve().parent.parent.parent / "cache" / "dlmf"
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cache-dir", type=Path, default=Path("/tmp/spool-build-dlmf/cache"))
+    ap.add_argument("--cache-dir", type=Path, default=default_cache)
     ap.add_argument("--delay", type=float, default=0.18, help="Delay in seconds between network requests")
     ap.add_argument("--chapters-only", action="store_true")
     ap.add_argument("--chapters", nargs="*", type=int, default=list(range(1, 37)))

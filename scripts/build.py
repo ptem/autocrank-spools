@@ -56,6 +56,7 @@ CONVERTER_TESTS: dict[str, list[str]] = {
     "lmfdb": ["converters/lmfdb/test-convert-lmfdb-spool.py"],
     "symmetricfunctions": ["converters/symmetricfunctions/test_converter.py"],
     "qseries-modern": ["converters/qseries-modern/verify_identities.py"],
+    "theorem-search": ["converters/theorem-search/test_convert_theorem_search.py"],
 }
 
 
@@ -111,15 +112,40 @@ def cmd_test(args: argparse.Namespace) -> int:
 def run_build_once(name: str, out_spool: Path) -> None:
     ac = find_autocrank()
     spools = load_registry()
-    if name not in spools:
+    info = spools.get(name)
+    if info is None and name not in CONVERTER_TESTS:
         raise SystemExit(f"Unknown spool `{name}`")
-    info = spools[name]
-    if info["source_type"] == "workspace":
+    if info is not None and info["source_type"] == "workspace":
         ws_dir = (ROOT / info["workspace_dir"]).resolve()
         export_script = ws_dir / "scripts" / "export_corpus_spool.py"
         if not export_script.is_file():
             raise SystemExit(f"Workspace export script not found: {export_script}")
         subprocess.run([sys.executable, str(export_script), "--out", str(out_spool)], cwd=str(ws_dir), check=True)
+        return
+
+    if name == "theorem-search":
+        src = ROOT / "cache" / "theorem-search"
+        out_spool.parent.mkdir(parents=True, exist_ok=True)
+        conv = subprocess.Popen(
+            [
+                sys.executable,
+                str(ROOT / "converters/theorem-search/convert-theorem-search-spool.py"),
+                str(src),
+            ],
+            stdout=subprocess.PIPE,
+        )
+        assert conv.stdout is not None
+        imp = subprocess.Popen(
+            [ac, "spool", "import", "--strict-edges", "-o", str(out_spool), "-"],
+            stdin=conv.stdout,
+        )
+        conv.stdout.close()
+        imp_rc = imp.wait()
+        conv_rc = conv.wait()
+        if conv_rc != 0:
+            raise subprocess.CalledProcessError(conv_rc, conv.args)
+        if imp_rc != 0:
+            raise subprocess.CalledProcessError(imp_rc, imp.args)
         return
 
     with tempfile.TemporaryDirectory(prefix=f"ac-spool-{name}-") as td:
