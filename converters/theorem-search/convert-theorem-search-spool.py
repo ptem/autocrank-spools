@@ -594,7 +594,7 @@ def main() -> int:
             with tempfile.TemporaryDirectory(prefix="ac-theorem-search-") as td:
                 ndjson_path = Path(td) / "joined.ndjson"
                 sql = build_duckdb_query(args.cache_dir, ndjson_path, category=args.category)
-                subprocess.run([duckdb_bin, "-c", sql], check=True)
+                subprocess.run([duckdb_bin, "-dark-mode", "-c", sql], check=True)
                 with ndjson_path.open("r", encoding="utf-8") as in_fh:
                     stats = convert_stream(
                         in_fh, out_fh.write, args.name, args.cite_key, args.citation, args.version

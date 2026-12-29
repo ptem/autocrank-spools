@@ -25,6 +25,7 @@
             (mkPython pkgs)
             pkgs.nodejs
             pkgs.sqlite
+            pkgs.duckdb
             pkgs.git
             pkgs.curl
           ];
@@ -34,7 +35,7 @@
             packages = basePackages;
             shellHook = ''
               if [ -t 1 ] && [ -t 2 ]; then
-                echo "autocrank-spools shell ready (python3 + sympy/mpmath + nodejs + sqlite)" >&2
+                echo "autocrank-spools shell ready (python3 + sympy/mpmath + nodejs + sqlite + duckdb)" >&2
               fi
             '';
           };
